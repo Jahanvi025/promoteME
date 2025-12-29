@@ -1,0 +1,40 @@
+{
+  "name": "valuegivr-gateway",
+  "version": "1.0.0",
+  "description": "valuegivr gateway",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon",
+    "start:nodemon": "ts-node index.ts",
+    "prod": "yarn run build && NODE_ENV=production node ./dist/index.js",
+    "build": "yarn tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-async-handler": "^1.2.0",
+    "express-validator": "^7.1.0",
+    "helmet": "^7.1.0",
+    "http-errors": "^2.0.0",
+    "http-proxy-middleware": "^3.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "nodemon": "^3.1.0",
+    "ts-node": "^10.9.2",
+    "yarn": "^1.22.22"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/morgan": "^1.9.9",
+    "@types/node": "^20.12.12",
+    "typescript": "^5.4.5"
+  }
+}
